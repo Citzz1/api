@@ -1,5 +1,5 @@
 {
-"baseUrl": "http://203.175.125.253:2032",
+"baseUrl": "http://zyrostore.id:3679",
   "updatedAt": "2026-12-23T12:00:00.000Z",
   "note": "Ganti baseUrl di sini kalau VPS pindah. APK ambil otomatis dari GitHub raw."
 }
